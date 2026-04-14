@@ -17,13 +17,13 @@ The goal is to analyze whether the generalized spatial reasoning of a frontier V
 
 ### 1. Deep Q-Network (DQN)
 * **Architecture:** Value-based reinforcement learning.
-* **Training:** 1,000,000 timesteps from scratch.
-* **Result:** **Score of 524.0.** The DQN successfully learned to track targets and utilize the shields. The most crucial tuning step was implementing an `EvalCallback` to prevent catastrophic forgetting, capturing the model weights at their absolute peak before the policy degraded.
+* **Training:** 2,000,000 timesteps from scratch.
+* **Result:** **Score of 655.0.** The DQN successfully learned to track targets and utilize the shields. The most crucial tuning step was implementing an `EvalCallback` to prevent catastrophic forgetting, capturing the model weights at their absolute peak before the policy degraded.
 
 ### 2. Proximal Policy Optimization (PPO)
 * **Architecture:** Actor-Critic policy gradient method.
-* **Training:** 1,000,000 timesteps using 8 parallel vector environments (`n_envs=8`).
-* **Result:** **Score of 475.0.** PPO demonstrated incredible training efficiency, processing over 1,000 frames per second during training and rapidly developing a highly competent, stable survival policy.
+* **Training:** 2,000,000 timesteps using 8 parallel vector environments (`n_envs=8`).
+* **Result:** **Score of 575.0.** PPO demonstrated incredible training efficiency, processing over 1,000 frames per second during training and rapidly developing a highly competent, stable survival policy.
 
 ### 3. Vision-Language Model (Qwen3.5-4B)
 * **Architecture:** 4-Billion parameter multimodal foundation model.
